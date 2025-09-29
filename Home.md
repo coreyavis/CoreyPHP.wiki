@@ -15,5 +15,3 @@ This is the documentation page for CoreyPHP.
     - CoreyHTML
     - CoreySecurity
     - CoreyTables
-
-This is a test.
