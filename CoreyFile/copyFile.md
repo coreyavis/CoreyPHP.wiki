@@ -22,6 +22,7 @@ copyFile(string $filename, string $destPath = ''): bool
 : Returns `true` if the file was copied successfully, or `false` on failure or permission/validation error.
 
 > :pushpin: Same-Directory Copy: Always appends a timestamp suffix in the format `YYYY-MM-DD_HHMM`.
+>
 > Same-Minute Multi-Copy: Appends an incremental index (`_1`, `_2`, etc.) if multiple copies are created within the exact same minute.
 
 ## Examples
