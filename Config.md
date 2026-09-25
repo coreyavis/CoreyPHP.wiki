@@ -10,10 +10,8 @@ This lists all configuration options for the CoreyPHP class, organized into glob
     - [CoreyPHP](#coreyphp)
     - [CoreyDB](#coreydb)
     - [CoreyFile](#coreyfile)
-    - [CoreyForm](#coreyform)
     - [CoreyFX](#coreyfx)
     - [CoreySecurity](#coreysecurity)
-    - [CoreyTable](#coreytable)
 4. [Developer Config](#developer-config)
 
 ## Config Methods
@@ -69,7 +67,9 @@ These configuration options are unique to its class.
 
 ### CoreyFile
 
-*No configuration options currently exist!*
+| Config Key | Default Value | Allowed Values | Description |
+| --- | --- | --- | --- |
+| copyAssets | true | *bool* | Copy local assets when using [endCode()](CoreyFile/endCode.md#copyAssets). |
 
 ### CoreyFX
 
