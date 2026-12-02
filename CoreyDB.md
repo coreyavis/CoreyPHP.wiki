@@ -21,7 +21,7 @@ The CoreyDB class simplifies MySQL interactions with clean, intuitive syntax for
     - [Helpers](#helpers)
 5. [Public Properties](#public-properties)
 6. [Configuration Options](#configuration-options)
-    
+
 ## Usage
 
 ```
@@ -31,7 +31,7 @@ $db = new CoreyDB(array $userConfig);
 ## Parameters
 
 **userConfig**
-: An array of initial configuration options which seamlessly merges into the master `CoreyPHP` configuration array; alternatively, use setConfig() to update these values later.
+: An array of initial configuration options merged into the class's default configuration array via `CoreyConfig`; alternatively, use `setConfig()` to update these values later.
 
 ## Public Methods
 
